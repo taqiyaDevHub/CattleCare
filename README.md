@@ -3,7 +3,7 @@
 ### 🌱 Smarter livestock record-keeping for small-scale farmers
 
 **CattleCare** is a web-based livestock management application developed
-by a four-member team for **CraftSolve Hackathon 2026**.
+by a four-member team.
 
 Managing livestock involves keeping track of animals, milk production,
 breeding, health, vaccinations and farm finances. CattleCare brings
@@ -23,8 +23,6 @@ Built with teamwork by:
 2.  **Fiza Zahid Ali**
 3.  **Mehwish Nawaz**
 4.  **Jawerya Shafi**
-
-🎯 **Event:** CraftSolve Hackathon 2026
 
 ------------------------------------------------------------------------
 
@@ -284,21 +282,18 @@ Authenticated endpoints require the appropriate authentication token.
 
 ------------------------------------------------------------------------
 
-## 🏁 About the Hackathon
-
-**CattleCare was created for CraftSolve Hackathon 2026.**
-
--   📅 **Hackathon start:** 20 October 2026
--   ⏳ **Submission deadline:** 4 November 2026
--   🏆 **Announced results date:** 8 November 2026
+## 💡 About the Project
 
 We built CattleCare around a practical idea: bringing important
 livestock records into one accessible digital platform.
 
 ------------------------------------------------------------------------
 
-## 💙 Built for CraftSolve Hackathon 2026
+## 🏆 Recognition
+
+CattleCare secured 3rd place in the Web Development -- Open Track
+(Ages 18+) at the International Digital Coding Competition 2026.
+
+------------------------------------------------------------------------
 
 **Your livestock. Your records. Better organized.**
-
-*CraftSolve --- We Don't Just Create, We Solve.*
